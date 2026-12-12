@@ -1,0 +1,38 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172b3c;
+  background: #f3f6fa;
+  font-synthesis: none;
+  line-height: 1.5;
+  font-weight: 400;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 280px; }
+.page { max-width: 620px; padding: 48px 24px 28px; margin: auto; }
+.eyebrow { color: #236d75; font-size: .78rem; font-weight: 800; letter-spacing: .16em; }
+h1 { font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.1; letter-spacing: -.045em; margin: 12px 0; }
+.intro > p:last-child { color: #506474; margin: 0 0 24px; }
+.converter { background: white; border: 1px solid #dce5eb; border-radius: 20px; padding: 26px; box-shadow: 0 12px 36px #19334a0a; }
+label { font-weight: 650; display: block; margin: 0 0 8px; }
+select, input { width: 100%; font: inherit; background: #f9fbfc; color: inherit; border: 1px solid #9cadb8; border-radius: 9px; padding: 12px; }
+select { margin-bottom: 20px; }
+select:focus-visible, input:focus-visible { outline: 3px solid #238e95; outline-offset: 3px; }
+.input-wrap { display: flex; align-items: center; gap: 12px; }
+.input-wrap input { min-width: 0; }
+.input-wrap span { color: #506474; font-weight: 700; }
+.result { margin-top: 24px; padding: 20px; border-radius: 14px; background: #e4f3ef; color: #18594d; }
+.result > span { font-size: .9rem; font-weight: 650; }
+output { display: block; font-size: clamp(2rem, 8vw, 3.2rem); font-weight: 750; letter-spacing: -.045em; overflow-wrap: anywhere; }
+.result p { margin: 4px 0 0; color: #35675e; font-size: .87rem; }
+.reference { margin: 28px 0; }
+.reference h2 { font-size: 1rem; }
+.reference dl { margin: 0; }
+.reference dl > div { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px solid #dce5eb; padding: 9px 0; }
+.reference dd { margin: 0; font-weight: 650; text-align: right; }
+.reference p, footer { font-size: .79rem; color: #506474; }
+footer { border-top: 1px solid #dce5eb; padding-top: 16px; }
+@media (max-width: 400px) {
+  .page { padding: 28px 16px; }
+  .converter { padding: 18px; }
+  .reference dl > div { flex-wrap: wrap; }
+}
